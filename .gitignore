@@ -1,49 +1,25 @@
-# =============================================================================
-# Root .gitignore — covers all modules
-# =============================================================================
-
-# Environment secrets — NEVER commit these
+# secrets - never commit
 .env
-*.env.local
-*.env.production
+.env.*
+!.env.example
+*.key
+*.pem
+secrets/
 
-# --- Java / Maven ---
-backend/target/
-backend/.mvn/wrapper/maven-wrapper.jar
-backend/*.jar
-*.class
+# builds
+node_modules/
+dist/
+build/
+target/
+.angular/
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# misc
 *.log
-
-# --- Node / Angular ---
-frontend/node_modules/
-frontend/dist/
-frontend/.angular/
-frontend/.DS_Store
-
-# --- Python ---
-ai-service/venv/
-ai-service/__pycache__/
-ai-service/**/__pycache__/
-ai-service/*.pyc
-ai-service/.pytest_cache/
-ai-service/outputs/        # Generated AI content (can be large)
-*.egg-info/
-.mypy_cache/
-
-# --- Docker ---
-infra/docker/volumes/
-
-# --- Claude Code ---
-.claude/
-
-# --- IDE ---
-.idea/
-.vscode/settings.json
-*.iml
 .DS_Store
 Thumbs.db
-
-# --- OS ---
-*~
-.Spotlight-V100
-.Trashes
+.idea/
+.vscode/
